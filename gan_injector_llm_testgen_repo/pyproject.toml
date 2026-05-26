@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gan-injector-llm-testgen"
+version = "0.1.0"
+description = "Course project replication-style repository for LLM-based unit test generation on gan_injector."
+requires-python = ">=3.9"
+dependencies = [
+  "pytest>=7.4.0",
+  "pytest-cov>=4.1.0",
+  "PyYAML>=6.0.1",
+  "pandas>=2.0.0",
+  "matplotlib>=3.7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

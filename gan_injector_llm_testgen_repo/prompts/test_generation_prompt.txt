@@ -1,0 +1,20 @@
+你是一名熟悉 PyTorch 和深度学习工程测试的开发者。
+请为下面的 gan_injector 代码生成 pytest 单元测试。
+
+要求：
+1. 测试必须可独立运行，不依赖真实训练数据集。
+2. 默认在 CPU 上运行，不要调用 .cuda()。
+3. 不要执行完整训练循环，只测试函数或类的局部行为。
+4. 可以使用 torch.randn 构造小规模输入张量。
+5. 断言应检查 shape、dtype、返回类型、数值有效性、异常处理或关键约束。
+6. 如果需要配置对象，请使用 dict 或 SimpleNamespace 构造最小 mock。
+7. 输出完整 pytest 测试代码，不要输出解释。
+
+被测代码：
+{focal_code}
+
+相关上下文：
+{context}
+
+已有测试风格：
+{test_example}

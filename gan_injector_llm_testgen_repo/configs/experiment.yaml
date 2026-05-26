@@ -1,0 +1,13 @@
+project_root: examples/gan_injector
+focal_file: data/focal_units.jsonl
+out_dir: outputs/demo
+provider: mock
+max_repair: 1
+pytest_timeout: 30
+metrics:
+  - syntax_pass_rate
+  - import_pass_rate
+  - runtime_pass_rate
+  - assertion_pass_rate
+  - coverage_improvement
+  - manual_fix_count
